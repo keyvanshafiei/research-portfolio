@@ -52,3 +52,7 @@ body{background:#FBFAF6}
 .abph .me{position:absolute;right:-43px;top:46%;width:80px;height:80px;border-radius:50%;background:#0F3D2E;color:#D9F26B;font-family:'Instrument Serif',Georgia,serif;font-size:36px;line-height:1;display:flex;align-items:center;justify-content:center;padding-bottom:4px}
 .abtxt{padding-left:24px;align-self:start}
 @media(max-width:900px){.about.abx{grid-template-columns:1fr}.abt{font-size:72px;margin-bottom:16px}.about.abx .abph{max-width:280px;align-self:start}.abph img{height:auto}.abtxt{padding-left:0;margin-top:24px}}
+
+/* Mono labels: real bold instead of synthetic bold + stroke, so letters stay crisp at 100% */
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/jetbrains-mono-latin-700-normal.woff2) format('woff2')}
+.k>span,.steps span,.persona .tag,.persona dt,.abpath span,.case small{font-family:'JetBrains Mono',ui-monospace,monospace;font-size:13px;font-weight:700;-webkit-text-stroke:0;letter-spacing:.03em;line-height:1.45}
